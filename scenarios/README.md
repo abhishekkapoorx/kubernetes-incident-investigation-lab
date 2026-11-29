@@ -3,7 +3,7 @@
 These fixtures mutate only namespaced Online Boutique objects. They require a reachable `kind-*` kubectl context, `jq`, and a baseline captured from the currently deployed Boutique release.
 
 ```bash
-export NAMESPACE=boutique
+export NAMESPACE=default
 ./scenarios/run.sh snapshot
 ./scenarios/run.sh 01-crashloop-missing-env inject
 ./scenarios/run.sh 01-crashloop-missing-env revert
@@ -11,7 +11,7 @@ export NAMESPACE=boutique
 ./scenarios/run.sh all-revert
 ```
 
-`NAMESPACE` defaults to `boutique`. Every Kubernetes command passes the current `kind-*` context and this namespace explicitly. The static Alertmanager fixtures use `boutique`; change their labels when replaying them against another namespace.
+`NAMESPACE` defaults to `default`, matching the checked-in Online Boutique deployment used by the demo runbook. Every Kubernetes command passes the current `kind-*` context and this namespace explicitly. Alertmanager fixtures use the same namespace and representative pod names; collectors fall back to a current workload pod if a fixture's pod name is stale.
 
 Run `./scenarios/run.sh` without arguments for the interactive menu. It lets you choose a scenario number, test one or all scenarios, reset one or all scenarios, view active state, or capture a baseline. The numbered menu is equivalent to the command-line forms below.
 

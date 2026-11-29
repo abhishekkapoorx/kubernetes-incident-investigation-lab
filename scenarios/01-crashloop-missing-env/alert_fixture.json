@@ -1,15 +1,15 @@
 {
     "version": "4",
-    "groupKey": "{}:{alertname=KubePodCrashLooping,namespace=boutique}",
+    "groupKey": "{}:{alertname=KubePodCrashLooping,namespace=default}",
     "status": "firing",
     "receiver": "incident-agent",
     "groupLabels": {
         "alertname": "KubePodCrashLooping",
-        "namespace": "boutique"
+        "namespace": "default"
     },
     "commonLabels": {
         "alertname": "KubePodCrashLooping",
-        "namespace": "boutique",
+        "namespace": "default",
         "severity": "critical"
     },
     "commonAnnotations": {
@@ -22,7 +22,7 @@
             "status": "firing",
             "labels": {
                 "alertname": "KubePodCrashLooping",
-                "namespace": "boutique",
+                "namespace": "default",
                 "pod": "checkoutservice-7d9f8c6b7d-x4m2p",
                 "deployment": "checkoutservice",
                 "severity": "critical"

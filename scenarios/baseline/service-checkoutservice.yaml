@@ -3,19 +3,19 @@
   "kind": "Service",
   "metadata": {
     "annotations": {
-      "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Service\",\"metadata\":{\"annotations\":{},\"labels\":{\"app\":\"checkoutservice\",\"skaffold.dev/run-id\":\"4ea25f3d-013f-4043-81e6-8ed85b4b1b62\"},\"name\":\"checkoutservice\",\"namespace\":\"default\"},\"spec\":{\"ports\":[{\"name\":\"grpc\",\"port\":5050,\"targetPort\":5050}],\"selector\":{\"app\":\"checkoutservice\"},\"type\":\"ClusterIP\"}}\n"
+      "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Service\",\"metadata\":{\"annotations\":{},\"labels\":{\"app\":\"checkoutservice\",\"skaffold.dev/run-id\":\"e2855267-adba-4105-b35c-3f2f44fe28f3\"},\"name\":\"checkoutservice\",\"namespace\":\"default\"},\"spec\":{\"ports\":[{\"name\":\"grpc\",\"port\":5050,\"targetPort\":5050}],\"selector\":{\"app\":\"checkoutservice\"},\"type\":\"ClusterIP\"}}\n"
     },
     "labels": {
       "app": "checkoutservice",
-      "skaffold.dev/run-id": "4ea25f3d-013f-4043-81e6-8ed85b4b1b62"
+      "skaffold.dev/run-id": "e2855267-adba-4105-b35c-3f2f44fe28f3"
     },
     "name": "checkoutservice",
     "namespace": "default"
   },
   "spec": {
-    "clusterIP": "10.96.58.9",
+    "clusterIP": "10.96.85.192",
     "clusterIPs": [
-      "10.96.58.9"
+      "10.96.85.192"
     ],
     "internalTrafficPolicy": "Cluster",
     "ipFamilies": [
