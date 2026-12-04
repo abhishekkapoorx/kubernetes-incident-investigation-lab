@@ -2,7 +2,7 @@
 set -euo pipefail
 
 SCENARIOS_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-NAMESPACE="${NAMESPACE:-boutique}"
+NAMESPACE="${NAMESPACE:-default}"
 STATE_DIR="$SCENARIOS_DIR/.state"
 BASELINE_DIR="$SCENARIOS_DIR/baseline"
 TIMEOUT_SECONDS="${SCENARIO_TIMEOUT_SECONDS:-180}"
